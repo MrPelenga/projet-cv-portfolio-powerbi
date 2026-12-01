@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "notes-appel-crm-ia-2026-11",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7533122678795468801",
+    embedUrn: "urn:li:share:7533122678795468801",
+    embedText: "300 notes d'appel dans le CRM. Zéro champ « prochaine étape » rempli. 📝\n\nExemple fictif, mais le schéma est courant.\n\nAvant :\nAprès chaque appel, le commercial tape une note libre dans Salesforce.\n« Intéressé. Revoir le budget en janvier, voir avec la DAF. Trouve ça un peu cher. »\n\nL'info est là. Mais impossible de la filtrer, de la compter ou de relancer au bon moment.\nPour le manager, une seule option : tout relire.\n\nAprès :\nUn scénario Make envoie chaque nouvelle note à un modèle de langage, avec une consigne simple : extraire 4 champs.\n\n→ Prochaine étape\n→ Date de relance\n→ Objection principale\n→ Interlocuteur à impliquer\n\nLes champs se remplissent dans Salesforce. La note d'origine reste intacte.\n\nCe qui change : on peut enfin sortir « toutes les relances de janvier » ou compter combien de fois le prix bloque. 🔍\n\nLes garde-fous que je mettrais : ⚠️\n- un statut « à vérifier » quand le modèle n'est pas sûr\n- une relecture humaine sur un échantillon les premières semaines\n- vérifier ce qu'on a le droit d'envoyer à un service externe (données personnelles, RGPD)\n\nL'IA ne remplace pas la note du commercial. Elle la rend exploitable.\n\n#IA #SalesOps #Salesforce #Make #CRM",
+    date: "2026-11-30",
+    title: "300 notes d'appel dans le CRM, zéro champ « prochaine étape » rempli",
+    excerpt: "Un scénario Make envoie chaque nouvelle note d'appel à un modèle de langage pour en extraire 4 champs : prochaine étape, date de relance, objection principale et interlocuteur à impliquer. L'IA ne remplace pas la note du commercial. Elle la rend exploitable.",
+    tags: ["IA", "SalesOps", "Salesforce", "Make"],
+    title_en: "300 call notes in the CRM, zero \"next step\" fields filled in",
+    excerpt_en: "A Make scenario sends each new call note to a language model to extract 4 fields: next step, follow-up date, main objection and contact to involve. AI doesn't replace the sales rep's note. It makes it usable.",
+  },
+  {
     id: "power-query-excel-2026-11",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7532001537167065089",
     embedUrn: "urn:li:share:7532001537167065089",

@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "passage-relais-ventes-ops-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7534519396317331457",
+    embedUrn: "urn:li:share:7534519396317331457",
+    embedText: "Lundi, le client signe. Jeudi, il écrit : « Il se passe quelque chose de votre côté ? » 📭\n\nExemple fictif, mais l'histoire est banale.\n\nLe commercial a passé l'opportunité en « Gagné » dans Salesforce. Pour lui, le dossier est clos.\nL'équipe ops, elle, n'a rien reçu. Ni le contact, ni le périmètre vendu, ni la date de démarrage promise au téléphone.\n\nTrois jours de silence, juste après la signature. C'est précisément le moment où le client se demande s'il a bien fait.\n\nPersonne n'a fait d'erreur. Le passage de relais reposait simplement sur la mémoire de quelqu'un.\n\nCe que je mettrais en place, avec Make ou Zapier : ⚙️\n\n1. Déclencheur : une opportunité passe en « Gagné ».\n2. Contrôle : contact, montant, produit et date de démarrage sont remplis. Sinon, retour au commercial avant d'aller plus loin.\n3. Création automatique de la fiche projet côté ops, avec le résumé du deal.\n4. Une tâche au responsable ops pour appeler le client sous 24 h. Un humain, pas un mail générique.\n\n⚠️ La limite : si les infos clés ne sont que dans la tête du commercial, aucun scénario ne les transmettra. L'étape 2 sert surtout à ça.\n\nLa vente se termine à la signature. Pas la relation client.\n\n#Automatisation #SalesOps #Salesforce #Make #CustomerSuccess",
+    date: "2026-12-04",
+    title: "Lundi, le client signe. Jeudi, il demande s'il se passe quelque chose",
+    excerpt: "Quand une opportunité passe en « Gagné », un scénario Make ou Zapier contrôle les infos clés, crée la fiche projet côté ops et demande au responsable ops d'appeler le client sous 24 h. La vente se termine à la signature. Pas la relation client.",
+    tags: ["Automatisation", "SalesOps", "Salesforce", "Customer Success"],
+    title_en: "Monday, the client signs. Thursday, they ask if anything is happening",
+    excerpt_en: "When an opportunity moves to \"Won\", a Make or Zapier scenario checks the key information, creates the project record on the ops side and asks the ops lead to call the client within 24 hours. The sale ends at signature. The client relationship doesn't.",
+  },
+  {
     id: "notes-appel-crm-ia-2026-11",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7533122678795468801",
     embedUrn: "urn:li:share:7533122678795468801",

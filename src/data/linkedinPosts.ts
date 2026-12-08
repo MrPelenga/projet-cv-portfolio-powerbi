@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "taux-conversion-cohorte-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7535621630547390466",
+    embedUrn: "urn:li:share:7535621630547390466",
+    embedText: "20 signatures en novembre. 100 leads arrivés en novembre.\nÇa ne fait pas 20 % de conversion. 🤔\n\nExemple fictif, mais le calcul est partout.\n\nOctobre : 200 leads, 20 signatures → 10 %.\nNovembre : 100 leads, 20 signatures → 20 %.\n\nSur le papier, le taux a doublé.\nEn réalité, avec un cycle de vente de deux mois, les signatures de novembre viennent surtout des leads de septembre et d'octobre. Ceux de novembre n'ont pas encore eu le temps de signer.\n\nL'équipe ne vend pas mieux. Il est juste arrivé moitié moins de leads. 📉\n\nLa méthode que je préfère : raisonner par cohorte. 🛠️\n\n1. Pour chaque lead : date de création, date de signature (vide si pas signé).\n2. Une colonne « mois de création ». C'est la cohorte.\n3. Une colonne « signé sous 90 jours » : =SI(ET(C2<>\"\";C2-B2<=90);1;0)\n4. Un tableau croisé dans Excel, ou une matrice dans Power BI : par cohorte, nombre de signés ÷ nombre de leads.\n\nChaque ligne répond alors à une seule question : sur les leads arrivés ce mois-là, combien ont signé ?\n\n⚠️ La limite : une cohorte de moins de 90 jours n'est pas terminée. On l'affiche à part, sinon le dernier mois a toujours l'air catastrophique.\n\nDiviser les signatures du mois par les leads du mois, c'est mélanger deux histoires.\n\n#Data #SalesOps #PowerBI #Excel #Analytics",
+    date: "2026-12-07",
+    title: "20 signatures, 100 leads en novembre : ça ne fait pas 20 % de conversion",
+    excerpt: "Avec un cycle de vente de deux mois, les signatures de novembre viennent surtout des leads de septembre et d'octobre. La méthode que je préfère : raisonner par cohorte. Diviser les signatures du mois par les leads du mois, c'est mélanger deux histoires.",
+    tags: ["Data", "SalesOps", "Power BI", "Excel"],
+    title_en: "20 deals signed, 100 leads in November: that's not a 20% conversion rate",
+    excerpt_en: "With a two-month sales cycle, November's signed deals mostly come from September and October leads. The method I prefer: think in cohorts. Dividing the month's signed deals by the month's leads mixes two different stories.",
+  },
+  {
     id: "passage-relais-ventes-ops-2026-12",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7534519396317331457",
     embedUrn: "urn:li:share:7534519396317331457",

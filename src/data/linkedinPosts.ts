@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "mois-en-cours-vs-mois-complet-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7536342641144369154",
+    embedUrn: "urn:li:share:7536342641144369154",
+    embedText: "Et si la « chute » de vos ventes ce mois-ci n'était qu'un problème de calendrier ? 📅\n\nExemple fictif, mais le piège est fréquent.\n\nOn est le 9 décembre. Le dashboard affiche :\nNovembre : 120 000 €\nDécembre : 36 000 €\nUne belle barre rouge à −70 %. 📉\n\nSauf que décembre compte 9 jours de ventes. Novembre en comptait 30.\n\nRamené au même nombre de jours : 120 000 € ÷ 30 × 9 = 36 000 €.\nExactement le même rythme. Rien n'a chuté.\n\nCe genre de barre rouge déclenche pourtant des réunions, des relances en urgence, parfois des décisions.\n\nEt si on comparait toujours à date équivalente ? 🔍\n\n→ du 1er au 9 décembre face au 1er au 9 novembre, avec le vrai cumul et pas une règle de trois\n→ ou la même période l'an dernier, si l'activité est saisonnière\n→ et le mois en cours affiché à part, avec la mention « en cours »\n\nDans Power BI, ça tient en deux mesures : un cumul depuis le début du mois (TOTALMTD), puis le même cumul décalé d'un mois (DATEADD).\n\n⚠️ La limite : un mois n'est pas linéaire. Jours fériés, fin de trimestre, semaine de Noël… La comparaison à date équivalente réduit le biais, elle ne le supprime pas.\n\nUn mois incomplet ne se compare pas à un mois complet.\n\n#Data #PowerBI #BusinessIntelligence #SalesOps #DataViz",
+    date: "2026-12-09",
+    title: "Et si la « chute » de vos ventes n'était qu'un problème de calendrier ?",
+    excerpt: "Décembre compte 9 jours de ventes, novembre en comptait 30 : ramené au même nombre de jours, c'est exactement le même rythme. Dans Power BI, la comparaison à date équivalente tient en deux mesures. Un mois incomplet ne se compare pas à un mois complet.",
+    tags: ["Data", "Power BI", "Business Intelligence", "SalesOps"],
+    title_en: "What if this month's sales \"drop\" were just a calendar problem?",
+    excerpt_en: "December has 9 days of sales, November had 30: brought back to the same number of days, it's exactly the same pace. In Power BI, comparing on an equivalent date basis takes two measures. An incomplete month can't be compared to a complete month.",
+  },
+  {
     id: "taux-conversion-cohorte-2026-12",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7535621630547390466",
     embedUrn: "urn:li:share:7535621630547390466",

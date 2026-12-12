@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "automatiser-apres-la-main-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7537067417743691776",
+    embedUrn: "urn:li:share:7537067417743691776",
+    embedText: "N'automatisez pas une tâche que vous n'avez jamais faite à la main. ✋🏾\n\nVenant de quelqu'un qui aime Make et Zapier, ça peut surprendre. C'est pourtant la règle que je m'applique avant de monter un scénario.\n\nExemple fictif : un manager veut envoyer automatiquement chaque devis signé à la comptabilité. Le scénario est prêt en une heure.\n\nPremière semaine :\n→ une remise négociée au téléphone, absente du CRM\n→ un client qui facture une autre entité que celle du contrat\n→ un acompte que la compta attendait, et dont personne n'avait parlé\n\nLe scénario a tout transmis sans broncher. Erreurs comprises.\n\nFaire la tâche soi-même quelques fois, c'est voir passer ces exceptions avant qu'elles ne passent dans le flux. 🔍\n\nCe que je note pendant ces passages manuels :\n1. chaque étape, dans l'ordre\n2. chaque fois que je vais chercher une info ailleurs\n3. chaque fois que je dois poser une question à quelqu'un\n\nLe 1 devient le scénario. Le 2, les connexions à prévoir. Le 3, les cas qui restent à un humain. ⚙️\n\nOui, ça prend quelques heures au départ. Un scénario reconstruit trois fois en prend davantage.\n\nAutomatiser, c'est rendre rapide ce qui est déjà clair. Pas l'inverse.\n\n#Automatisation #Make #Zapier #SalesOps #Process",
+    date: "2026-12-11",
+    title: "N'automatisez pas une tâche que vous n'avez jamais faite à la main",
+    excerpt: "Faire la tâche soi-même quelques fois, c'est voir passer les exceptions avant qu'elles ne passent dans le flux. Automatiser, c'est rendre rapide ce qui est déjà clair. Pas l'inverse.",
+    tags: ["Automatisation", "Make", "Zapier", "Process"],
+    title_en: "Don't automate a task you've never done by hand",
+    excerpt_en: "Doing the task yourself a few times lets you see the exceptions before they slip into the flow. Automating means making fast what is already clear. Not the other way around.",
+  },
+  {
     id: "mois-en-cours-vs-mois-complet-2026-12",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7536342641144369154",
     embedUrn: "urn:li:share:7536342641144369154",

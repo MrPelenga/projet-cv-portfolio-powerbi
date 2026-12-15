@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "sales-navigator-alertes-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7538287012152446976",
+    embedUrn: "urn:li:share:7538287012152446976",
+    embedText: "Refaire la même recherche dans Sales Navigator chaque lundi matin, c'est s'en servir comme d'un annuaire. 📇\n\nLe problème :\nOn filtre par secteur, taille d'entreprise, poste. On parcourt des dizaines de profils. La semaine suivante, on recommence, sans savoir ce qui a changé entre-temps.\n\nL'outil sait pourtant faire ce tri à notre place. Ce que je configure en premier : 🔔\n\n→ Enregistrer la recherche. Sales Navigator signale ensuite les nouveaux résultats, au lieu de tout reparcourir.\n→ Sauvegarder les leads et les comptes qui comptent, dans des listes. Les alertes suivent : changement de poste, arrivée dans une nouvelle entreprise.\n→ Côté comptes : alertes sur une hausse des effectifs ou l'arrivée d'un nouveau dirigeant.\n→ Sur une recherche, le filtre « a changé de poste ces 90 derniers jours ».\n\nLe gain : on passe de « qui pourrais-je contacter ? » à « pourquoi le contacter maintenant ? ».\nUn nouveau directeur commercial, c'est une raison d'écrire. Un profil de plus dans une liste, non. 🎯\n\nLes limites ⚠️\n- Les données sont déclarées par les membres. Un profil pas à jour, c'est une alerte fausse ou absente.\n- Les alertes ne couvrent que ce qu'on a sauvegardé.\n- Pas d'export natif : la synchronisation avec Salesforce dépend de l'offre souscrite.\n- Une alerte n'est pas un message. Il reste à écrire quelque chose d'utile.\n\nVos comptes cibles qui ont changé de responsable commercial ce trimestre : vous l'avez su à temps, ou découvert après coup ?\n\n#SalesNavigator #Prospection #SalesOps #LinkedIn #Salesforce",
+    date: "2026-12-14",
+    title: "Sales Navigator : des alertes plutôt que des recherches répétées",
+    excerpt: "Refaire la même recherche dans Sales Navigator chaque lundi matin, c'est s'en servir comme d'un annuaire. Le gain : on passe de « qui pourrais-je contacter ? » à « pourquoi le contacter maintenant ? ».",
+    tags: ["Sales Navigator", "Prospection", "SalesOps", "Salesforce"],
+    title_en: "Sales Navigator: alerts rather than repeated searches",
+    excerpt_en: "Running the same Sales Navigator search every Monday morning means using it like a directory. The gain: you go from \"who could I contact?\" to \"why contact them now?\".",
+  },
+  {
     id: "automatiser-apres-la-main-2026-12",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7537067417743691776",
     embedUrn: "urn:li:share:7537067417743691776",

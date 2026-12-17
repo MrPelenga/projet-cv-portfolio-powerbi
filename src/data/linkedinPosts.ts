@@ -14,6 +14,18 @@ export interface LinkedInPost {
 // One entry = one real post. Keep dates in ISO format, newest first.
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "pipeline-pondere-taux-reels-2026-12",
+    url: "https://www.linkedin.com/feed/update/urn:li:share:7539015257411702785",
+    embedUrn: "urn:li:share:7539015257411702785",
+    embedText: "Un pipeline pondéré n'est pas plus fiable que les pourcentages qu'on lui donne. 📊\n\nExemple fictif.\n\nLe CRM attache une probabilité par défaut à chaque étape. Le forecast du trimestre donne :\n→ Découverte : 600 000 € × 10 % = 60 000 €\n→ Proposition : 300 000 € × 50 % = 150 000 €\n→ Négociation : 100 000 € × 80 % = 80 000 €\nTotal : 290 000 €.\n\nPersonne n'a jamais vérifié ces 10, 50 et 80 %.\n\nOn regarde les opportunités clôturées sur 12 mois. Celles passées par « Proposition » ont été gagnées 1 fois sur 4. Par « Négociation », 6 fois sur 10. Par « Découverte », 1 fois sur 20.\n\nMême pipeline, taux réels :\n600 000 × 5 % + 300 000 × 25 % + 100 000 × 60 % = 165 000 €.\n\n125 000 € d'écart. Sur un forecast présenté à la direction. 🎯\n\nLe calcul, en 3 étapes 🛠️\n1. Exporter les opportunités clôturées (gagnées et perdues) avec l'historique des étapes.\n2. Pour chaque étape : nombre de gagnées ÷ nombre d'opportunités passées par cette étape.\n3. Dans Power BI, une table « Étapes » avec ce taux, puis la mesure :\nSUMX(Opportunités, Opportunités[Montant] * RELATED(Étapes[Taux réel]))\n\n⚠️ Les limites\n- Avec peu d'opportunités clôturées, les taux bougent beaucoup d'un mois à l'autre.\n- Nouvelle offre ou nouveau marché : l'historique ne dit plus grand-chose.\n- Un pipeline pondéré est une moyenne. Il ne dit rien d'un deal en particulier.\n\nLes probabilités par défaut sont une hypothèse. L'historique, une mesure.\n\n#Data #PowerBI #SalesOps #Forecast #Salesforce",
+    date: "2026-12-16",
+    title: "Pipeline pondéré : probabilités par défaut ou taux réels ?",
+    excerpt: "Un pipeline pondéré n'est pas plus fiable que les pourcentages qu'on lui donne. Les probabilités par défaut sont une hypothèse. L'historique, une mesure.",
+    tags: ["Data", "Power BI", "SalesOps", "Forecast"],
+    title_en: "Weighted pipeline: default probabilities or actual rates?",
+    excerpt_en: "A weighted pipeline is no more reliable than the percentages you give it. Default probabilities are an assumption. History is a measurement.",
+  },
+  {
     id: "sales-navigator-alertes-2026-12",
     url: "https://www.linkedin.com/feed/update/urn:li:share:7538287012152446976",
     embedUrn: "urn:li:share:7538287012152446976",
